@@ -259,15 +259,17 @@
     background: #FAFAFA;
     border-radius: 10px;
     padding: 10px 12px;
-    position: relative;
-    box-sizing: border-box;
     height: 50px;
-     display: flex;           /* Включаем flexbox */
-    align-items: center;     /* Вертикальное центрирование */
     gap: 8px;      
     padding: 12px 20px;
-    /* border: none; */
     flex-direction: row-reverse;
-    /* cursor: pointer; */
     color: #7C7C7C;
+    justify-content: flex-start;
+        padding-left: 0;     /* убрать отступ слева */
+    padding-right: 40px; /* сохранить справа */
+    
+        
 }
+
+.speed-delivery:hover {
+    background: rgb(241 241 241);
